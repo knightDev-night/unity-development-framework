@@ -17,6 +17,9 @@ namespace m039.Common
 
         public readonly int Random()
         {
+            if (min > max)
+                return max;
+
             return UnityEngine.Random.Range(min, max + 1);
         }
     }
